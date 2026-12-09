@@ -3,12 +3,12 @@ plugins:
     - https://github.com/{{index GroupParts 1}}/{{index GroupParts 2}}/releases/download/v{{Version}}/{{Product}}-{{Version}}-{{OS}}-{{Arch}}.tgz
   plugins:
     - locator:
-        id: com.palantir.godel-conjure-plugin:conjure-plugin:7.22.0
+        id: com.palantir.godel-conjure-plugin:conjure-plugin:7.23.0
         checksums:
-          darwin-amd64: 2ca2aefa5c9f0c9dbd67064ad449f4fe7f5ee018c7f8ef2b53596a8048148856
-          darwin-arm64: 4454a3df01d0dc9fbff1c842c40fd5dc8954a4d20c792f1d95ef3d2139c74642
-          linux-amd64: a2311530a4e8d12ebd7c3a421f176d305f2b3af8440e78ca3d39df93a617ec93
-          linux-arm64: 42b9ddae1f86c669caa094906e687d8649a424eb5741e99c1a52b724155b7b39
+          darwin-amd64: b04b94f0e06114ae1a6f6371bdff40bcef1b5fb9b0121b8c7c5ebb5a2e43ca3b
+          darwin-arm64: 02ad14fe28dcd5dd9ea292a1f786e85db55e9e15844fca0ab4d7945f71f778e1
+          linux-amd64: b2ea7cf98cbca7a76ac850dc2167f94e6f52220942a8d3b559302f21c137e52d
+          linux-arm64: cfa786727e3e1b2a42387ec8aad71e33784afb883bdb98d05f566de16c3dde77
     - locator:
         id: com.palantir.godel-mod-plugin:mod-plugin:1.66.0
         checksums:
