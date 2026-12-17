@@ -15,13 +15,21 @@
 package gopath
 
 import (
+	"path/filepath"
 	"strings"
 )
 
 // TrimPrefix trims everything up to the first /src/ as a heuristic for limiting the file to the go import path. This is a
 // very simple heuristic that will break if the GOPATH exists in a directory with /src/ in the path
 // (e.g. ~/src/go/src/github...), but is considered best-effort.
+//
+// If the provided path is not absolute, it is returned unmodified.
 func TrimPrefix(absolutePath string) string {
+	// Paths recorded in binaries built with -trimpath (or -gcflags=-trimpath) are already in import-path form, and
+	// cutting at /src/ would truncate them if the module path or module contains a "src" directory.
+	if !filepath.IsAbs(absolutePath) {
+		return absolutePath
+	}
 	const srcDir = `/src/`
 	if _, after, ok := strings.Cut(absolutePath, srcDir); ok {
 		return after
